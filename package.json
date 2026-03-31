@@ -1,0 +1,24 @@
+{
+  "name": "qr_code_generator",
+  "version": "1.0.0",
+  "description": "qr code generator of user url",
+  "homepage": "https://github.com/Unicus-11/QR_code_generator#readme",
+  "bugs": {
+    "url": "https://github.com/Unicus-11/QR_code_generator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Unicus-11/QR_code_generator.git"
+  },
+  "license": "ISC",
+  "author": "Disha",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "inquirer": "^13.3.2",
+    "qr-image": "^3.2.0"
+  }
+}
